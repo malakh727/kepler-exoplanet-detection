@@ -1,0 +1,13 @@
+# Dataset files — download from Kaggle:
+# https://www.kaggle.com/datasets/keplersmachines/kepler-labelled-time-series-data
+exoTrain.csv
+exoTest.csv
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+.env
